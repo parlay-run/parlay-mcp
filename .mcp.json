@@ -1,7 +1,8 @@
 {
   "mcpServers": {
     "parlay": {
-      "url": "https://mcp.parlay.run/mcp",
+      "type": "http",
+      "url":"https://mcp.parlay.run/mcp",
       "transport": "streamable-http",
       "headers": {
         "Authorization": "Bearer ${PARLAY_TOKEN}"

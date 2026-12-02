@@ -70,6 +70,7 @@ Drop the `parlay` entry from `.mcp.json` (at the root of this repo) into your cl
 {
   "mcpServers": {
     "parlay": {
+      "type": "http",
       "url": "https://mcp.parlay.run/mcp",
       "transport": "streamable-http",
       "headers": {
