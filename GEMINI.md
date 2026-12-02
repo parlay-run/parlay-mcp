@@ -13,12 +13,12 @@ Parlay aggregates live prediction market data across real-money venues and senti
 - `scan_discrepancies`: use when the user asks for arbitrage, price gaps, spreads, or cross-venue disagreement.
 - `inspect_platform`: use when the user names a specific venue and wants that venue's markets or coverage.
 
-## Venue coverage (Phase 1 validated)
+## Venue coverage
 
 - Polymarket + Kalshi = primary real-money
-- Limitless = active real-money; systematic small premium on long-tail favorites (DIRECTIONAL SIGNAL, NOT executable arbitrage)
-- Manifold = play-money only; hardcoded marketType:'sentiment'; excluded from real-money tools by design
-- Opinion.trade = listed but ~no public liquidity (19/20 zero-volume in Phase 1 sample); NOT a broken connector
+- Limitless = active real-money
+- Manifold = play-money; treated as sentiment-only and excluded from real-money tools
+- Opinion.trade = listed but currently has little public liquidity
 - Smarkets / Myriad / Metaculus / Probable / Baozi = catalog-only via PMXT
 
 ## Critical caveats
