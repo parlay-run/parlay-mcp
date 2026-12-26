@@ -112,9 +112,11 @@ Drop the `parlay` entry from `.mcp.json` (at the root of this repo) into your cl
 
 ## Pricing
 
-- **Free**: 15 tool calls / month (search_markets, market_brief)
-- **Pro**: $29/mo, 150 calls / month
-- **Team**: coming soon, 1,500 calls / month
+- **Free**: $0, 5 calls / month with `search_markets` and `market_brief`
+- **Pro**: $29/month, 150 calls / month across all 6 tools
+- **Credit pack**: $9 one-time for 30 credits, valid for 12 months. 1 credit = 1 call on any tool, no subscription required
+
+Each tool invocation counts as one call. Monthly calls are used first, then credits; on Free, the four Pro tools use credits only. See [parlay.run/pricing](https://parlay.run/pricing) for current details.
 
 ## Built on
 
