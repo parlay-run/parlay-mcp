@@ -19,7 +19,7 @@ Parlay aggregates live prediction market data across real-money venues and senti
 - Limitless = active real-money
 - Manifold = play-money; treated as sentiment-only and excluded from real-money tools
 - Opinion.trade = listed but currently has little public liquidity
-- Smarkets / Myriad / Metaculus / Probable / Baozi = catalog-only via PMXT
+- Smarkets / Myriad / Metaculus / Probable / Baozi = catalog listings only, via third-party market data providers
 
 ## Critical caveats
 

@@ -1,6 +1,6 @@
 # Terms of Service
 
-**Last updated:** May 8, 2026
+**Last updated:** December 29, 2026
 
 ## 1. Agreement
 
@@ -58,10 +58,11 @@ and for complying with applicable laws and venue rules.
 
 ## 6. Data Sources and Source Attribution
 
-Parlay may use public, partner, and venue-provided data sources, including
-Polymarket, Kalshi, Limitless, Manifold, Opinion.trade status information,
-PMXT, and other source-linked market data. Source availability, market wording,
-settlement rules, timestamps, and data quality can differ by venue.
+Parlay may obtain data from venues, public sources, partners, and third-party
+market data providers. This may include data from Polymarket, Kalshi,
+Limitless, and Manifold, status information for Opinion.trade, and other market
+data with links to its sources. Source availability, market wording, settlement
+rules, timestamps, and data quality can differ by venue.
 
 You may not remove, obscure, or misrepresent Parlay source attribution, venue
 names, source URLs, or caveats when redistributing Parlay outputs.
@@ -109,11 +110,11 @@ exhaustion, operational risk, legal risk, or violation of these Terms.
 ## 9. Third-Party Services
 
 Parlay depends on third-party services and data sources, including Stripe,
-Cloudflare, Vercel, Cloudflare D1, Neon Postgres, PMXT, prediction-market
-venues, public APIs, MCP clients, hosting providers, and authentication
-providers. Their terms and privacy policies may also apply. Parlay is not
-responsible for third-party services, outages, data changes, or venue
-decisions.
+Cloudflare, Vercel, Cloudflare D1, Neon Postgres, market data providers,
+prediction-market venues, public APIs, MCP clients, hosting providers, and
+authentication providers. Their terms and privacy policies may also apply.
+Parlay is not responsible for third-party services, outages, data changes,
+or venue decisions.
 
 ## 10. Repository License
 

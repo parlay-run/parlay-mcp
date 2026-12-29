@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated:** May 8, 2026
+**Last updated:** December 29, 2026
 
 ## Overview
 
@@ -97,8 +97,9 @@ Parlay:
   account, plan, quota, and dashboard records.
 - **Stripe** processes paid subscriptions, invoices, checkout, billing status,
   and refunds when payment flows are enabled.
-- **PMXT and data sources** may provide or help identify prediction-market
-  data, source metadata, and attribution fields.
+- **Third-party market data providers** may receive your search terms and
+  selected venue to return prediction market data, source links, and
+  attribution details.
 - **Prediction-market venues and public data sources** may include Polymarket,
   Kalshi, Limitless, Manifold, Opinion.trade status information, venue APIs,
   public pages, and other source-linked market data.

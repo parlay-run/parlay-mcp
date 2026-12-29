@@ -6,7 +6,9 @@ The AI-native intelligence layer for prediction markets.
 
 ![Parlay cross-venue spread comparison across Polymarket and Kalshi](./docs/hero.png)
 
-Parlay is a hosted MCP server for searching, comparing, and briefing prediction markets from AI assistants. It is a PMXT-backed aggregator over Polymarket, Kalshi, and Limitless, with Manifold treated separately as a sentiment-only signal. This repository is the public bundle and connection reference for the hosted Parlay service at `https://mcp.parlay.run/mcp`; it does not contain the MCP server implementation.
+Parlay is a hosted MCP server that lets AI assistants search, compare, and summarize prediction markets across Polymarket, Kalshi, and Limitless. It reports Manifold's play-money forecasts separately as a measure of community sentiment.
+
+This repository contains the public bundle and connection instructions for `https://mcp.parlay.run/mcp`. The server implementation is private.
 
 ## What it does
 
@@ -117,10 +119,6 @@ Drop the `parlay` entry from `.mcp.json` (at the root of this repo) into your cl
 - **Credit pack**: $9 one-time for 30 credits, valid for 12 months. 1 credit = 1 call on any tool, no subscription required
 
 Each tool invocation counts as one call. Monthly calls are used first, then credits; on Free, the four Pro tools use credits only. See [parlay.run/pricing](https://parlay.run/pricing) for current details.
-
-## Built on
-
-Parlay's real-money venue access is built on [PMXT](https://www.pmxt.dev), an open-source unified SDK for prediction market venues. Parlay adds the AI intelligence layer on top: event comparability, settlement-risk metadata, sentiment isolation, and tool orchestration for MCP. PMXT trading methods are explicitly **not** exposed by Parlay — the hosted product is read-only by design.
 
 ## Resources
 
